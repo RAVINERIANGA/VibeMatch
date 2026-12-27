@@ -59,3 +59,22 @@ python clustering.py
 ```
 
 Or open and execute `clustering.ipynb` in Jupyter / VS Code.
+
+## Phase 4: Recommendation System
+
+Builds a content-based Spotify recommender using **Spotipy** (with Kaggle Secrets / environment-variable credential loading and local-dataset fallback), computing mean standardized audio-feature vectors and returning nearest neighbors via cosine distance.
+
+### Files
+
+- `recommender.py` — Standalone Python script implementing `find_song`, `get_song_data`, `get_mean_vector`, `flatten_dict_list`, and `recommend_songs`, with test cases across multiple genres and edge cases.
+- `recommender.ipynb` — Jupyter notebook version of Phase 4.
+
+### Running Phase 4
+
+Optionally set `SPOTIFY_CLIENT_ID` and `SPOTIFY_CLIENT_SECRET` (or configure them as Kaggle Secrets) for live Spotify API fallback, then run:
+
+```bash
+python recommender.py
+```
+
+Or open and execute `recommender.ipynb` in Jupyter / VS Code.
