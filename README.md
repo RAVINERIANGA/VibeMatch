@@ -42,3 +42,20 @@ python eda.py
 ```
 
 Or open and execute `eda.ipynb` in Jupyter / VS Code.
+
+## Phase 3: Clustering
+
+Applies `StandardScaler` + `KMeans` pipelines to cluster Spotify genres (`k=12`) and songs (`k=25`), then visualizes the clusters interactively using **t-SNE** (genres) and **PCA** (songs).
+
+### Files
+
+- `clustering.py` — Standalone Python script for Phase 3 clustering (saves interactive HTML plots and static PNG previews under `outputs/`).
+- `clustering.ipynb` — Jupyter notebook version of Phase 3.
+
+### Running Phase 3
+
+```bash
+python clustering.py
+```
+
+Or open and execute `clustering.ipynb` in Jupyter / VS Code.
