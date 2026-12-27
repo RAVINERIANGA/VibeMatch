@@ -25,3 +25,20 @@ python reading_data.py
 ```
 
 Or open and execute `reading_data.ipynb` in Jupyter / VS Code.
+
+## Phase 2: Exploratory Data Analysis (EDA)
+
+Visualizes track distributions by decade, sound feature and loudness trends over time, top 10 genres by popularity, genre and artist word clouds, and top 10 most prolific vs. most popular artists, concluding with key data insights for VibeMatch.
+
+### Files
+
+- `eda.py` — Standalone Python script for Phase 2 EDA (saves PNG and interactive HTML charts under `outputs/`).
+- `eda.ipynb` — Jupyter notebook version of Phase 2.
+
+### Running Phase 2
+
+```bash
+python eda.py
+```
+
+Or open and execute `eda.ipynb` in Jupyter / VS Code.
